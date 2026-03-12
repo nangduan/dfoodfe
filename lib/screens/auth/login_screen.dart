@@ -22,7 +22,7 @@ class LoginScreen extends StatelessWidget {
             ),
             SizedBox(height: 50),
             Padding(
-              padding: const EdgeInsets.fromLTRB(30.0,40.0,30.0,32.0),
+              padding: const EdgeInsets.only(left: 30.0, right: 30.0, bottom: 16.0),
               child: TextField(
                 decoration: InputDecoration(
                   labelText: 'Email',
@@ -42,7 +42,7 @@ class LoginScreen extends StatelessWidget {
               ),
             ),
             Padding(
-              padding: const EdgeInsets.fromLTRB(30.0,8.0,30.0,8.0),
+              padding: const EdgeInsets.only(left: 30.0, right: 30.0, bottom: 8.0),
               child: TextField(
                 decoration: InputDecoration(
                   labelText: 'Password',
@@ -71,7 +71,7 @@ class LoginScreen extends StatelessWidget {
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(50),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 50, vertical: 15),
+                  padding: EdgeInsets.symmetric(horizontal: 100, vertical: 14),
                 ),
                 child: Text(
                   'Login',
@@ -80,7 +80,7 @@ class LoginScreen extends StatelessWidget {
               ),
             ),
             Padding(
-              padding: const EdgeInsets.fromLTRB(30.0,6.0,30.0,24.0),
+              padding: const EdgeInsets.only(top: 8.0, bottom: 8.0),
               child: ElevatedButton(
                 onPressed: () {
                   // Handle login logic here
@@ -90,7 +90,7 @@ class LoginScreen extends StatelessWidget {
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(50),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 50, vertical: 15),
+                  padding: EdgeInsets.symmetric(horizontal: 50, vertical: 14),
                 ),
                 child: Text(
                   'Fogot Password?',
