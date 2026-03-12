@@ -1,3 +1,4 @@
+import 'package:dfood/core/constants/colors.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
@@ -83,7 +84,7 @@ class LoginScreen extends StatelessWidget {
               padding: const EdgeInsets.only(top: 8.0, bottom: 8.0),
               child: ElevatedButton(
                 onPressed: () {
-                  // Handle login logic here
+                  showForgotPassword(context);
                 },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Colors.orange,
@@ -112,4 +113,85 @@ class LoginScreen extends StatelessWidget {
       ),
     );
   }
+}
+void showForgotPassword(BuildContext context) {
+  showDialog(
+    context: context,
+    barrierColor: Colors.black54,
+    builder: (context) {
+      return Dialog(
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(30),
+        ),
+        child: Container(
+          padding: EdgeInsets.all(25),
+          height: 320,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+
+              // Close button
+              Align(
+                alignment: Alignment.topRight,
+                child: GestureDetector(
+                  onTap: () {
+                    Navigator.pop(context);
+                  },
+                  child: CircleAvatar(
+                    radius: 12,
+                    backgroundColor: Colors.orange,
+                    child: Icon(Icons.close, size: 14, color: Colors.white),
+                  ),
+                ),
+              ),
+
+              SizedBox(height: 10),
+
+              Text(
+                "Forgot\nPassword.",
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+
+              SizedBox(height: 25),
+
+              TextField(
+                decoration: InputDecoration(
+                  hintText: "Enter your account email",
+                  filled: true,
+                  fillColor: Colors.white70,
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(30),
+                    borderSide: BorderSide.none,
+                  ),
+                  contentPadding:
+                  EdgeInsets.symmetric(horizontal: 20, vertical: 14),
+                ),
+              ),
+
+              SizedBox(height: 25),
+
+              SizedBox(
+                width: double.infinity,
+                child: ElevatedButton(
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor:Colors.orange,
+                    padding: EdgeInsets.symmetric(vertical: 15),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(30),
+                    ),
+                  ),
+                  onPressed: () {},
+                  child: Text("Reset Password"),
+                ),
+              ),
+            ],
+          ),
+        ),
+      );
+    },
+  );
 }

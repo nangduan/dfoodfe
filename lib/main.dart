@@ -1,6 +1,8 @@
 
 import 'package:dfood/screens/auth/login_screen.dart';
 import 'package:dfood/screens/auth/rigister_screen.dart';
+import 'package:dfood/screens/home/home_screen.dart';
+import 'package:dfood/screens/main/main_screen.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
@@ -22,7 +24,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         primaryColor: AppColors.primary,
       ),
-      home: RegiserScreen(),
+      home: MainScreen(),
 
     );
   }
